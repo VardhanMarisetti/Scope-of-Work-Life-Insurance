@@ -1,0 +1,40 @@
+"""
+cols_to_scale = ['Age', 'Region', 'Number Of Dependants', 'BMI_Category',
+       'Income_Lakhs', 'Medical History', 'Insurance_Plan',
+       'Gender_Male',
+       'Smoking_Status_Occasional', 'Smoking_Status_Regular',
+       'Employment_Status_Salaried', 'Employment_Status_Self-Employed']
+
+Gender  :  <ArrowStringArray>
+['Male', 'Female']
+Length: 2, dtype: str
+Region  :  <ArrowStringArray>
+['Northwest', 'Southeast', 'Northeast', 'Southwest']
+Length: 4, dtype: str
+Marital_status  :  <ArrowStringArray>
+['Unmarried', 'Married']
+Length: 2, dtype: str
+BMI_Category  :  <ArrowStringArray>
+['Normal', 'Obesity', 'Overweight', 'Underweight']
+Length: 4, dtype: str
+Smoking_Status  :  <ArrowStringArray>
+[    'No Smoking',        'Regular',     'Occasional',      'Smoking=0',
+ 'Does Not Smoke',    'Not Smoking']
+Length: 6, dtype: str
+Employment_Status  :  <ArrowStringArray>
+['Salaried', 'Self-Employed', 'Freelancer']
+Length: 3, dtype: str
+Income_Level  :  <ArrowStringArray>
+['<10L', '10L - 25L', '> 40L', '25L - 40L']
+Length: 4, dtype: str
+Medical History  :  <ArrowStringArray>
+[                           'Diabetes',                 'High blood pressure',
+                          'No Disease',      'Diabetes & High blood pressure',
+                             'Thyroid',                       'Heart disease',
+ 'High blood pressure & Heart disease',                  'Diabetes & Thyroid',
+            'Diabetes & Heart disease']
+Length: 9, dtype: str
+Insurance_Plan  :  <ArrowStringArray>
+['Bronze', 'Silver', 'Gold']
+"""
+
